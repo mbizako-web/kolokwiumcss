@@ -102,27 +102,45 @@ font-size: 18px;
 font-weight: 700;
 line-height: 27px;
 }
-#services {
+#serv {
 display: flex;
 flex-direction: row;
 align-items: center;
 justify-content: space-between;
 }
 #pierwszac {
+padding:0px 12px ;
 display: flex;
 flex-direction: column;
 align-items:center;
 flex-wrap: wrap;
 }
 #drugac {
+padding:0px 12px ;
 display: flex;
 flex-direction: column;
 align-items:center;
 flex-wrap: wrap;
 }
 #trzeciac {
+padding:0px 12px ;
 display: flex;
 flex-direction: column;
 align-items:center;
 flex-wrap: wrap;
+}
+#textserv{
+padding: 0px 0px;
+display: flex;
+flex-direction: column;
+align-items:center;
+flex-wrap: wrap;
+}
+#services{
+padding: 48px 96px;
+}
+#textserv h2{
+box-sizing: border-box;
+color: rgb(33, 37, 41);
+font-family: Montserrat, -apple-system, BlinkMacSystemFont, "Segoe UI";
 }
