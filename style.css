@@ -102,3 +102,27 @@ font-size: 18px;
 font-weight: 700;
 line-height: 27px;
 }
+#services {
+display: flex;
+flex-direction: row;
+align-items: center;
+justify-content: space-between;
+}
+#pierwszac {
+display: flex;
+flex-direction: column;
+align-items:center;
+flex-wrap: wrap;
+}
+#drugac {
+display: flex;
+flex-direction: column;
+align-items:center;
+flex-wrap: wrap;
+}
+#trzeciac {
+display: flex;
+flex-direction: column;
+align-items:center;
+flex-wrap: wrap;
+}
